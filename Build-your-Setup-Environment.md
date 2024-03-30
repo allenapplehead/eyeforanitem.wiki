@@ -1,6 +1,6 @@
 ## 1. Setup
 
-### 1.1 Build ROS2 containers
+### 1.1 Build Docker Containers
 Due to Docker images being large in nature, you are basically required to buy and attach an SSD to your Jetson Orin. Then, you can set it up by following this guide: [https://www.jetson-ai-lab.com/tips_ssd-docker.html](https://www.jetson-ai-lab.com/tips_ssd-docker.html)
 
 Then, build the ros2 humble container:
