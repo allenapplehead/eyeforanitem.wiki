@@ -17,7 +17,7 @@ The Jetson Orin is connected to an ESP32 via microusb to interface with our IMU 
 
 This [guide](https://www.youtube.com/watch?v=Nf7HP9y6Ovo) is really good to set up Platformio to build your own ESP32 scripts, and set up ESP32 for ros2 integration. Just follow this Youtube guide exactly but use the files in `/drivebase` instead of his starter code.
 
-<mark>After successful setup, you should have `/microros_ws` on the root level of this repository</mark>, and `main.cpp` built and uploaded to your ESP32. You should be able to see the `/imu` and /drivebase_subscriber` topics via `ros2 topic list`.
+<mark>After successful setup, you should have `/microros_ws` on the root level of this repository</mark>, and `main.cpp` built and uploaded to your ESP32. You should be able to see the `/imu` and `/drivebase_subscriber` topics via `ros2 topic list`.
 
 ### 1.3 Setup Isaac ROS (with CUDA accelerated Apriltags)
 
