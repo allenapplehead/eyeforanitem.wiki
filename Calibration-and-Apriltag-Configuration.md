@@ -20,6 +20,8 @@ Once you've entered all your tags into the yaml file, it is useful to visualize 
 ./run_ros.sh  # enter our docker container
 cd scripts && python3 visualize_tags.py
 ```
+![image](https://github.com/allenapplehead/eyeforanitem/assets/44914805/dfccca67-7893-4ec5-9e9d-962b9382c227)
+
 
 ```
 # Camera Extrinsics
