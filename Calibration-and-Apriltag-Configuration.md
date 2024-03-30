@@ -6,7 +6,9 @@ To set up camera extrinsics, you will have to obtain t_B_CB (the translation fro
 ![image](https://github.com/allenapplehead/eyeforanitem/assets/44914805/eea9ee11-79d2-4f08-b423-ba473fcd5865)
 
 
-To set up Apriltags, first print them. I used the tag36h11 family from [https://github.com/AprilRobotics/apriltag-imgs](https://github.com/AprilRobotics/apriltag-imgs). Make sure each tag's ID is unique when you print them out.
+To set up Apriltags, first print them. I used the tag36h11 family from [https://github.com/AprilRobotics/apriltag-imgs](https://github.com/AprilRobotics/apriltag-imgs). Make sure each tag's ID is unique when you print them out. Personally, I printed tags out with these settings:
+![image](https://github.com/allenapplehead/eyeforanitem/assets/44914805/509c0d6b-2bac-4127-821a-f9dd851e5770)
+
 
 To then enter each tag into the configuration file, you will need to specify its id, its position, and rotation. For id, its simply the id of the tag. For position, you have to measure, from the center of the Apriltag, the x, y, and z displacement to the origin of the world (assumed to be the robot starting point). 
 ![image](https://github.com/allenapplehead/eyeforanitem/assets/44914805/69ec347a-b21e-4800-864d-bee9d1671af5)
