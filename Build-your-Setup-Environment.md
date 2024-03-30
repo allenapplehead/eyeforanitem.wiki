@@ -137,6 +137,12 @@ cd /rosbags  # or where-ever you put your rosbags
 ros2 bag record -o tag_test /drivebase_subscriber /image_raw /imu /tag_detections
 ```
 
+### Graphics passthrough with ssh
+For some reason, applications like teamviewer for VNC won't work on the Jetson unless an external monitor is attached to it. I think you can solve this by buying a dummy plug or doing fancy linux tricks but this didn't impact me enough to warrant those methods.
+
+Instead, to get gui applications over an ssh connection on Windows, I used the ssh extension on vscode to do my development, and used VcXsrv to display graphical applications. This is a good guide I followed to set up VcXsrv on my Windows machine [https://yunusmuhammad007.medium.com/jetson-nano-vs-code-x11-forwarding-over-ssh-d97fd2290973](https://yunusmuhammad007.medium.com/jetson-nano-vs-code-x11-forwarding-over-ssh-d97fd2290973).
+
+### Bluetooth Teleop
 If you instead just wish to drive the robot manually using pure arduino code without any Jetson software:
 * Upload `arduino_code/drivebase/drivebase.ino` onto the ESP32
 * Download an arduino car app on your phone. I'm using "Arduino Car"
