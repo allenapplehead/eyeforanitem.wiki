@@ -2,7 +2,7 @@ There are a few config files you need to fill out depending on your specific set
 
 ## Camera Extrinsics and Apriltag Params
 **`robot_ws/src/localizer/config/tags.yaml`**
-To set up camera extrinsics, you will have to obtain t_B_CB (the translation from body to camera in body frame) and R_B_C (rotation matrix from camera frame to body frame). These don't have to be super accurate, just good enough. The frames for my setup are defined in the picture below. Note that the frame convention for the camera and IMU are predetermined, so the only different would be how you mount one relative to the other. For detailed descriptions about the frames, refer to page 2 and 3 of [https://drive.google.com/file/d/1re9Iy_McZaQV1AxbQdOVJHL6NPVnaKzJ/view?usp=sharing](https://drive.google.com/file/d/1re9Iy_McZaQV1AxbQdOVJHL6NPVnaKzJ/view?usp=sharing).
+To set up camera extrinsics, you will have to obtain t_B_CB (the translation from body to camera in body frame) and R_B_C (rotation matrix from camera frame to body frame). These don't have to be super accurate, just good enough. The frames for my setup are defined in the picture below. Note that the frame convention for the camera and IMU are predetermined, so the only difference would be how you mount one relative to the other. For detailed descriptions about the frames, refer to page 2 and 3 of [https://drive.google.com/file/d/1re9Iy_McZaQV1AxbQdOVJHL6NPVnaKzJ/view?usp=sharing](https://drive.google.com/file/d/1re9Iy_McZaQV1AxbQdOVJHL6NPVnaKzJ/view?usp=sharing).
 ![image](https://github.com/allenapplehead/eyeforanitem/assets/44914805/eea9ee11-79d2-4f08-b423-ba473fcd5865)
 
 
