@@ -20,7 +20,8 @@ Once you've entered all your tags into the yaml file, it is useful to visualize 
 ./run_ros.sh  # enter our docker container
 cd scripts && python3 visualize_tags.py
 ```
-![image](https://github.com/allenapplehead/eyeforanitem/assets/44914805/dfccca67-7893-4ec5-9e9d-962b9382c227)
+![image](https://github.com/allenapplehead/eyeforanitem/assets/44914805/cfcf43da-9a78-4669-ba69-5d2af9b3648d)
+
 
 
 ```
