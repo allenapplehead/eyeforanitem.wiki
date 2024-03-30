@@ -124,6 +124,7 @@ To process your most recent command line query (saved into `out.txt` by previous
 cd scripts
 python3 find_obj.py
 ```
+You will then see the top 8 image matches corresponding to your query on the screen. If you see an image that matches your object, click on it, and another window will pop up displaying the location and orientation of the robot at which the image was taken.
 
 ## 3. Bonus / Helpful features
 
